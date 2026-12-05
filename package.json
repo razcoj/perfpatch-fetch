@@ -1,0 +1,49 @@
+{
+	"name": "@perfpatch/fetch",
+	"version": "0.1.0",
+	"description": "The Fetch API adapter of Perfpatch.",
+	"keywords": [
+		"perfpatch",
+		"pxdl",
+		"web-performance",
+		"html",
+		"fetch",
+		"middleware",
+		"astro",
+		"hono",
+		"cloudflare-workers",
+		"deno",
+		"bun",
+		"netlify"
+	],
+	"license": "Apache-2.0",
+	"author": "Razvan Cojocariu",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/razcoj/perfpatch-fetch.git"
+	},
+	"type": "module",
+	"exports": {
+		".": "./dist/fetch.js"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"prepack": "rm -rf dist && tsc -p .",
+		"test": "tsc -p test && node --test 'build/test/*.test.js'"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"dependencies": {
+		"@perfpatch/core": "0.1.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.19.2",
+		"typescript": "^5.9.3"
+	},
+	"engines": {
+		"node": "^20.16.0 || >=22.3.0"
+	}
+}
