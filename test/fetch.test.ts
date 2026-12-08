@@ -820,7 +820,8 @@ describe('the copies of resources', () =>
 
 	it('a copy whose path in copies.output is a folder logs one line for two pages', async () =>
 	{
-		// A folder at the path of the copy of /js/app.js makes the rename of the temporary file fail.
+		// A folder at the path of the copy of /js/app.js makes the rename of the temporary file
+		// fail.
 		const occupied = join(source, 'occupied');
 		const occupied_logged: string[] = [];
 
@@ -1071,7 +1072,7 @@ describe('the copies of merged sections', () =>
 	it('a copy name with the hash of a rule of another host is redirected to its original', async () =>
 	{
 		// The tag pass never merges a rule of another host with the rules of the site, so a name
-		// that mixes their hashes has no copy.
+		// that mixes their hashes does not have a copy.
 		const cdn_plan = '[https://cdn.example.org/css/style.css]\nreplace "x" "y"';
 		const cdn_compiled = Compiler.compile(cdn_plan, { hosts: ['example.com'] });
 		const style_stat = statSync(join(source, 'css', 'style.css'));
