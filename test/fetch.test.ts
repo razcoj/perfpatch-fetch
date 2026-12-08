@@ -1078,7 +1078,7 @@ describe('the copies of merged sections', () =>
 
 		assert.ok(!isFailure(cdn_compiled));
 
-		const cdn_rule = cdn_compiled.compiled.resources[0];
+		const cdn_rule = cdn_compiled.compiled.rules[0];
 
 		assert.ok(cdn_rule !== undefined);
 
